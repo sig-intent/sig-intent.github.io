@@ -7,6 +7,17 @@
 # Newest first: the homepage appends these after the essays, which are sorted by
 # date, so the order in this file is the order they appear.
 
+- title: "Prompt Engineering: guía práctica"
+  url: https://aelena.com/prompt-eng/
+  kind: Guide
+  meta: free, in Spanish · aelena.com
+  summary: >-
+    Free practical guide in Spanish (CC BY 4.0), rewritten for 2026: what still
+    works and what has expired, reasoning models, context engineering, agents
+    and tools, evaluation. 52 example prompts, six runnable notebooks with
+    measured results, a PDF edition and an agent skill. Source on GitHub at
+    https://github.com/aelena/prompt-eng
+
 - title: Build a Tokenizer in C
   url: https://aelena74.gumroad.com/l/c-tokenizer
   meta: gumroad.com
