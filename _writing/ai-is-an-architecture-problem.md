@@ -9,6 +9,7 @@ description: >-
   Shipping AI in production is a distributed-systems problem with ML as one
   component. Why POCs stall at the demo-to-production cliff, and the reframe.
 date: 2026-05-09
+last_modified_at: 2026-10-02
 reading_time: "6 min read"
 tags: [ai-strategy, architecture, distributed-systems]
 pull_quote: >-

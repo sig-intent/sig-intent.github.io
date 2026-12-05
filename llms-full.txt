@@ -23,5 +23,5 @@ Topics: {{ essay.tags | join: ", " }}{% endif %}
 
 {{ essay.standfirst | strip_newlines }}
 
-{{ essay.content | strip_html | strip }}
+{{ essay.content | replace: '<h2', '## <h2' | replace: '<h3', '### <h3' | replace: '<li>', '- <li>' | strip_html | strip }}
 {% endfor %}

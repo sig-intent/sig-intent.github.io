@@ -9,6 +9,7 @@ description: >-
   Why pure specialization fails when AI makes breadth cheap — and why the naive
   generalist argument fails too. The second depth is what changes anything.
 date: 2026-08-17
+last_modified_at: 2026-10-02
 reading_time: "9 min read"
 tags: [engineering-org, careers, hiring, ai-strategy]
 pull_quote: >-
@@ -64,7 +65,7 @@ The taxonomy is right that the verticals rest on something, and wrong about what
 
 The base is **translation** — the ability to carry a constraint out of one domain's vocabulary and into another's without dropping it on the way. "This index will not survive the write volume" and "the month-end close will miss its window" are the same fact stated to two audiences, and someone has to be able to hold both forms of it at once and know they are the same. That capacity is what makes several depths compose into judgment instead of sitting alongside each other as unrelated party tricks.
 
-Gregor Hohpe's architect elevator makes the adjacent point about organizations: the value is in riding between the penthouse and the engine room, because the people on each floor cannot hear each other. What the elevator model understates is the entry condition. You cannot ride credibly to a floor whose language you have never actually spoken. Two or more depths are what buy you the ticket.
+Gregor Hohpe's [architect elevator](https://architectelevator.com) makes the adjacent point about organizations: the value is in riding between the penthouse and the engine room, because the people on each floor cannot hear each other. What the elevator model understates is the entry condition. You cannot ride credibly to a floor whose language you have never actually spoken. Two or more depths are what buy you the ticket.
 
 One thread I am deliberately leaving alone: depths that are *not* adjacent — that share little or no Venn overlap — produce the most interesting cross-pollination, and also the hardest translation problem. That deserves its own essay rather than a paragraph in this one.
 

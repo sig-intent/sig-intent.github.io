@@ -51,9 +51,10 @@ collections:
     permalink: /writing/:name/
 
 # A default social card so nothing is ever shared without one. Per-page
-# override: set `image:` in the front matter.
-twitter:
-  card: summary_large_image
+# override: set `image:` in the front matter. No `twitter:` block: there is no
+# X account, and the block made seo-tag emit twitter:site="@" and
+# twitter:creator="@Antonio Elena". With an image, the card is
+# summary_large_image anyway.
 
 defaults:
   - scope:
@@ -65,7 +66,10 @@ defaults:
       type: writing
     values:
       layout: essay
-      author: Antonio Elena
+      # name + url, so each BlogPosting's author resolves to the person's site.
+      author:
+        name: Antonio Elena
+        url: https://aelena.com
 
 # index.html carries minimal front matter so the essay list can be generated
 # from the collection — a hand-maintained list is what let the homepage

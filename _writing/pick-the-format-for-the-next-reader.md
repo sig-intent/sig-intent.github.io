@@ -9,6 +9,7 @@ description: >-
   Most format arguments are really arguments about who reads the artifact next.
   XML for contracts, HTML for the interface, Markdown for the conversation.
 date: 2026-05-10
+last_modified_at: 2026-10-02
 reading_time: "6 min read"
 tags: [ai-strategy, architecture, decision-craft, agentic-systems]
 pull_quote: >-

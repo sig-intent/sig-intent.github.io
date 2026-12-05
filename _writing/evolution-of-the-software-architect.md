@@ -9,6 +9,7 @@ description: >-
   The architect's job moved from drawing diagrams to framing decisions. What the
   elevator model leaves out is what the ride costs to keep.
 date: 2026-08-19
+last_modified_at: 2026-10-02
 reading_time: "9 min read"
 tags: [architecture, careers, engineering-org, decision-craft]
 pull_quote: >-
@@ -48,7 +49,7 @@ Outward into the seams. Between cloud and on-premise. Between platforms and prod
 
 The old architect produced diagrams of systems, largely self-contained with little or no outside calls and dependencies. The new architect's deliverable is not a static Visio file anymore. It is a crisp, defensible, live set of documented decisions with their assumptions written down, reversibility classified, optionality built-in and its implications explained to the people who need to understand them in a language that they understand (this has not really changed since then and communication is still key).
 
-Gregor Hohpe named this movement better than I will. His architect elevator rides between the penthouse and the engine room because the people on each floor cannot hear each other, and somebody has to carry the message without it turning into the telephone game. That destination has been described. What is missing is what the ride costs, and what happens when the building is not a skyscraper.
+[Gregor Hohpe](https://architectelevator.com) named this movement better than I will. His architect elevator rides between the penthouse and the engine room because the people on each floor cannot hear each other, and somebody has to carry the message without it turning into the telephone game. That destination has been described. What is missing is what the ride costs, and what happens when the building is not a skyscraper.
 
 ## Three things the elevator does not tell you
 
